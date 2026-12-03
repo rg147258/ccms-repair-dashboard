@@ -22,15 +22,15 @@
       "needs_review": 0
     },
     "D": {
-      "total": 247,
+      "total": 248,
       "open": 14,
-      "working": 6,
+      "working": 7,
       "completed": 227,
       "needs_review": 0
     },
     "E": {
-      "total": 173,
-      "open": 5,
+      "total": 174,
+      "open": 6,
       "working": 6,
       "completed": 162,
       "needs_review": 0
@@ -6278,6 +6278,16 @@
           "completeDate": "",
           "note": "",
           "unit": "D3"
+        },
+        {
+          "caseId": "D-0253",
+          "unit": "D1",
+          "floor": "1F",
+          "description": "給排水設備需檢查",
+          "trade": "水電",
+          "status": "處理中",
+          "completeDate": "",
+          "note": ""
         }
       ]
     },
@@ -8008,6 +8018,16 @@
           "caseId": "E-0173",
           "unit": "E1",
           "floor": "14F",
+          "description": "窗框、玻璃或窗用五金需檢查",
+          "trade": "鋁窗及玻璃",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "E-0174",
+          "unit": "E3",
+          "floor": "7F",
           "description": "窗框、玻璃或窗用五金需檢查",
           "trade": "鋁窗及玻璃",
           "status": "未處理",
@@ -11047,5 +11067,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-03T09:54:23Z"
+  "verifiedAt": "2026-12-03T10:29:40Z"
 }
