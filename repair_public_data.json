@@ -3,8 +3,8 @@
     "A": {
       "total": 72,
       "open": 0,
-      "working": 10,
-      "completed": 62,
+      "working": 6,
+      "completed": 66,
       "needs_review": 0
     },
     "B": {
@@ -17,15 +17,15 @@
     "C": {
       "total": 123,
       "open": 1,
-      "working": 16,
-      "completed": 106,
+      "working": 15,
+      "completed": 107,
       "needs_review": 0
     },
     "D": {
       "total": 247,
       "open": 14,
-      "working": 9,
-      "completed": 224,
+      "working": 6,
+      "completed": 227,
       "needs_review": 0
     },
     "E": {
@@ -45,8 +45,8 @@
     "G": {
       "total": 177,
       "open": 2,
-      "working": 15,
-      "completed": 160,
+      "working": 14,
+      "completed": 161,
       "needs_review": 0
     }
   },
@@ -679,7 +679,7 @@
           "unit": "A3",
           "floor": "9F",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "description": "衛浴設備需檢查",
           "note": "",
           "completeDate": ""
@@ -699,7 +699,7 @@
           "floor": "9F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "A1"
@@ -709,7 +709,7 @@
           "floor": "9F",
           "description": "給排水設備需檢查",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "A1"
@@ -729,7 +729,7 @@
           "floor": "9F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "A1"
@@ -3680,7 +3680,7 @@
           "floor": "14F",
           "description": "地坪表面需檢查",
           "trade": "地坪",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6104,7 +6104,7 @@
           "floor": "1F",
           "description": "景觀或植栽項目需檢查",
           "trade": "園藝",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "D1"
@@ -6114,7 +6114,7 @@
           "floor": "1F",
           "description": "景觀或植栽項目需檢查",
           "trade": "園藝",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "D1"
@@ -6185,7 +6185,7 @@
           "floor": "6F",
           "description": "廚具或廚房設備需檢查",
           "trade": "廚具",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -10879,7 +10879,7 @@
           "unit": "G2",
           "floor": "8F",
           "trade": "水電",
-          "status": "處理中",
+          "status": "已完成",
           "description": "水電設備需檢查",
           "completeDate": "",
           "note": ""
@@ -10907,5 +10907,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-01T05:25:01Z"
+  "verifiedAt": "2026-12-03T06:08:00.639Z"
 }
