@@ -9,9 +9,9 @@
     },
     "B": {
       "total": 175,
-      "open": 21,
-      "working": 8,
-      "completed": 146,
+      "open": 2,
+      "working": 11,
+      "completed": 162,
       "needs_review": 0
     },
     "C": {
@@ -23,9 +23,9 @@
     },
     "D": {
       "total": 248,
-      "open": 14,
-      "working": 7,
-      "completed": 227,
+      "open": 0,
+      "working": 20,
+      "completed": 228,
       "needs_review": 0
     },
     "E": {
@@ -1084,7 +1084,7 @@
           "floor": "13F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -1454,7 +1454,7 @@
           "floor": "7F",
           "description": "建築表面修繕事項",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -1534,7 +1534,7 @@
           "floor": "5F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -1714,7 +1714,7 @@
           "floor": "8F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B2"
@@ -1784,7 +1784,7 @@
           "floor": "13F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B5"
@@ -1884,7 +1884,7 @@
           "floor": "6F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B5"
@@ -1944,7 +1944,7 @@
           "floor": "5F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B1"
@@ -1954,7 +1954,7 @@
           "floor": "14F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "B1"
@@ -1964,7 +1964,7 @@
           "floor": "4F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "B2"
@@ -1984,7 +1984,7 @@
           "floor": "1F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -2024,7 +2024,7 @@
           "floor": "6F",
           "description": "窗框、玻璃或窗用五金需檢查",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B1"
@@ -2054,7 +2054,7 @@
           "floor": "1F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B2"
@@ -2064,7 +2064,7 @@
           "floor": "1F",
           "description": "地坪表面需檢查",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -2074,7 +2074,7 @@
           "floor": "3F",
           "description": "電氣設備需檢查",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B1"
@@ -2084,7 +2084,7 @@
           "floor": "5F",
           "description": "門扇、門框或五金需檢查",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B3"
@@ -2094,7 +2094,7 @@
           "floor": "12F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "B2"
@@ -2134,7 +2134,7 @@
           "floor": "11F",
           "description": "有滲漏水修繕事項",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B6"
@@ -2144,7 +2144,7 @@
           "floor": "11F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B6"
@@ -2154,7 +2154,7 @@
           "floor": "14F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "B7"
@@ -4644,7 +4644,7 @@
           "floor": "7F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4654,7 +4654,7 @@
           "floor": "7F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4674,7 +4674,7 @@
           "floor": "7F",
           "description": "建築表面修繕事項",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4684,7 +4684,7 @@
           "floor": "7F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "工務所",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4824,7 +4824,7 @@
           "floor": "8F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": "",
           "unit": "D5"
@@ -4884,7 +4884,7 @@
           "floor": "9F",
           "description": "給排水設備需檢查",
           "trade": "水電",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4894,7 +4894,7 @@
           "floor": "9F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -4914,7 +4914,7 @@
           "floor": "9F",
           "description": "磁磚或填縫需檢查",
           "trade": "磁磚",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D5"
@@ -4924,7 +4924,7 @@
           "floor": "9F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "工務所",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D1"
@@ -4944,7 +4944,7 @@
           "floor": "9F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D2"
@@ -5214,7 +5214,7 @@
           "floor": "11F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D5"
@@ -5244,7 +5244,7 @@
           "floor": "11F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "工務所",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D5"
@@ -5744,7 +5744,7 @@
           "floor": "15F",
           "description": "門扇、門框或五金需檢查",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D3"
@@ -5844,7 +5844,7 @@
           "floor": "1F",
           "description": "建築表面修繕事項",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": "",
           "unit": "D1"
