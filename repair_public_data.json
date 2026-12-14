@@ -44,8 +44,8 @@
     },
     "G": {
       "total": 188,
-      "open": 3,
-      "working": 15,
+      "open": 2,
+      "working": 16,
       "completed": 170,
       "needs_review": 0
     }
@@ -11570,7 +11570,7 @@
           "floor": "6F",
           "description": "電氣設備需檢查",
           "trade": "水電",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         },
@@ -11597,5 +11597,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-14T04:09:12.247Z"
+  "verifiedAt": "2026-12-14T04:16:36Z"
 }
