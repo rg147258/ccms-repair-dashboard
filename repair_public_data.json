@@ -24,8 +24,8 @@
     "D": {
       "total": 258,
       "open": 1,
-      "working": 26,
-      "completed": 231,
+      "working": 23,
+      "completed": 234,
       "needs_review": 0
     },
     "E": {
@@ -4945,7 +4945,7 @@
           "floor": "7F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -4975,7 +4975,7 @@
           "floor": "7F",
           "description": "建築表面修繕事項",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6145,7 +6145,7 @@
           "floor": "1F",
           "description": "建築表面修繕事項",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
