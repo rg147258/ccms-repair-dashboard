@@ -1,15 +1,15 @@
 {
   "aggregates": {
     "A": {
-      "total": 76,
-      "open": 1,
+      "total": 78,
+      "open": 3,
       "working": 6,
       "completed": 69,
       "needs_review": 0
     },
     "B": {
-      "total": 186,
-      "open": 1,
+      "total": 187,
+      "open": 2,
       "working": 12,
       "completed": 173,
       "needs_review": 0
@@ -22,31 +22,31 @@
       "needs_review": 0
     },
     "D": {
-      "total": 258,
-      "open": 1,
-      "working": 23,
-      "completed": 234,
+      "total": 260,
+      "open": 0,
+      "working": 24,
+      "completed": 236,
       "needs_review": 0
     },
     "E": {
-      "total": 179,
-      "open": 0,
+      "total": 180,
+      "open": 1,
       "working": 8,
       "completed": 171,
       "needs_review": 0
     },
     "F": {
-      "total": 133,
-      "open": 5,
-      "working": 6,
-      "completed": 122,
+      "total": 134,
+      "open": 4,
+      "working": 7,
+      "completed": 123,
       "needs_review": 0
     },
     "G": {
-      "total": 190,
-      "open": 3,
+      "total": 191,
+      "open": 1,
       "working": 15,
-      "completed": 172,
+      "completed": 175,
       "needs_review": 0
     }
   },
@@ -810,6 +810,26 @@
           "floor": "14F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0080",
+          "unit": "A2",
+          "floor": "14F",
+          "description": "廚具或廚房設備需檢查",
+          "trade": "廚具",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0081",
+          "unit": "A1",
+          "floor": "03F",
+          "description": "給排水設備需檢查",
+          "trade": "水電",
           "status": "未處理",
           "completeDate": "",
           "note": ""
@@ -2676,6 +2696,16 @@
           "description": "表面清潔需處理",
           "trade": "清潔",
           "status": "處理中",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "B-0187",
+          "unit": "B7",
+          "floor": "14F",
+          "description": "弱電設備需檢查",
+          "trade": "弱電",
+          "status": "未處理",
           "completeDate": "",
           "note": ""
         }
@@ -5445,7 +5475,7 @@
           "floor": "11F",
           "description": "建築表面修繕事項",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6635,7 +6665,7 @@
           "floor": "5F",
           "description": "弱電設備需檢查",
           "trade": "弱電",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6685,7 +6715,27 @@
           "floor": "07F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "未處理",
+          "status": "處理中",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "D-0264",
+          "unit": "D2",
+          "floor": "07F",
+          "description": "門扇、門框或五金需檢查",
+          "trade": "門框扇",
+          "status": "處理中",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "D-0265",
+          "unit": "D2",
+          "floor": "07F",
+          "description": "磁磚或填縫需檢查",
+          "trade": "磁磚",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         }
@@ -8483,6 +8533,16 @@
           "status": "已完成",
           "completeDate": "",
           "note": ""
+        },
+        {
+          "caseId": "E-0180",
+          "unit": "E3",
+          "floor": "07F",
+          "description": "門扇、門框或五金需檢查",
+          "trade": "門框扇",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
         }
       ]
     },
@@ -9765,7 +9825,7 @@
           "floor": "09F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -9795,7 +9855,7 @@
           "floor": "06F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         },
@@ -9815,6 +9875,16 @@
           "floor": "12F",
           "description": "牆面、天花或粉刷需檢查",
           "trade": "其他",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "F-0140",
+          "unit": "F2",
+          "floor": "12F",
+          "description": "門扇、門框或五金需檢查",
+          "trade": "門框扇",
           "status": "未處理",
           "completeDate": "",
           "note": ""
@@ -11650,7 +11720,7 @@
           "floor": "4F",
           "description": "修繕事項，公開明細僅列分類",
           "trade": "其他",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11680,7 +11750,7 @@
           "floor": "6F",
           "description": "電氣設備需檢查",
           "trade": "水電",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11720,12 +11790,22 @@
           "floor": "06F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "未處理",
+          "status": "處理中",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "G-0192",
+          "unit": "G2",
+          "floor": "08F",
+          "description": "電氣設備需檢查",
+          "trade": "水電",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         }
       ]
     }
   },
-  "verifiedAt": "2026-12-16T03:46:26Z"
+  "verifiedAt": "2026-12-18T04:12:20Z"
 }
