@@ -2,9 +2,9 @@
   "aggregates": {
     "A": {
       "total": 78,
-      "open": 1,
+      "open": 0,
       "working": 8,
-      "completed": 69,
+      "completed": 70,
       "needs_review": 0
     },
     "B": {
@@ -24,8 +24,8 @@
     "D": {
       "total": 260,
       "open": 0,
-      "working": 22,
-      "completed": 238,
+      "working": 20,
+      "completed": 240,
       "needs_review": 0
     },
     "E": {
@@ -38,8 +38,8 @@
     "F": {
       "total": 134,
       "open": 0,
-      "working": 7,
-      "completed": 127,
+      "working": 6,
+      "completed": 128,
       "needs_review": 0
     },
     "G": {
@@ -810,7 +810,7 @@
           "floor": "14F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6675,7 +6675,7 @@
           "floor": "14F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6685,7 +6685,7 @@
           "floor": "14F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -9815,7 +9815,7 @@
           "floor": "11F",
           "description": "衛浴設備需檢查",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11807,5 +11807,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-22T11:22:56Z"
+  "verifiedAt": "2026-12-23T04:15:50Z"
 }
