@@ -10,8 +10,8 @@
     "B": {
       "total": 188,
       "open": 1,
-      "working": 10,
-      "completed": 177,
+      "working": 9,
+      "completed": 178,
       "needs_review": 0
     },
     "C": {
@@ -2585,7 +2585,7 @@
           "floor": "5F",
           "description": "門扇、門框或五金需檢查",
           "trade": "門框扇",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11827,5 +11827,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-25T08:51:26Z"
+  "verifiedAt": "2026-12-25T09:04:27Z"
 }
