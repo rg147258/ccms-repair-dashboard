@@ -24,8 +24,8 @@
     "D": {
       "total": 260,
       "open": 0,
-      "working": 19,
-      "completed": 241,
+      "working": 17,
+      "completed": 243,
       "needs_review": 0
     },
     "E": {
@@ -4995,7 +4995,7 @@
           "floor": "7F",
           "description": "報修項目：次浴。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -5025,7 +5025,7 @@
           "floor": "7F",
           "description": "電子門五金表面損傷。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
