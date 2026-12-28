@@ -44,9 +44,9 @@
     },
     "G": {
       "total": 192,
-      "open": 1,
-      "working": 15,
-      "completed": 176,
+      "open": 0,
+      "working": 13,
+      "completed": 179,
       "needs_review": 0
     }
   },
@@ -10860,7 +10860,7 @@
           "floor": "8F",
           "description": "報修項目：大門、門門檻；報修提及凹損。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -10870,7 +10870,7 @@
           "floor": "8F",
           "description": "報修項目：門門檻不鏽鋼；報修提及有凹痕。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11030,7 +11030,7 @@
           "floor": "9F",
           "description": "報修項目：窗外；報修提及髒污。",
           "trade": "其他",
-          "status": "未處理",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         },
@@ -11040,7 +11040,7 @@
           "floor": "9F",
           "description": "報修項目：門檻蓋板。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
