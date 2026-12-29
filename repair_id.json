@@ -786,6 +786,7 @@
     "報修項目：前陽台上方天花；報修提及漏水。報修項目：牆壁、陽台地板。報修項目：外牆上方、金屬雨遮、牆壁。報修項目：雨遮內部天花。": "Item yang dilaporkan: balkon depan · bagian atas · plafon; laporan menyebutkan bocor. Item yang dilaporkan: dinding; balkon · lantai. Item yang dilaporkan: dinding luar · bagian atas; logam · kanopi; dinding. Item yang dilaporkan: kanopi · bagian dalam · plafon.",
     "主浴毛巾桿：掉落。": "kamar mandi utama · batang handuk: terlepas.",
     "報修項目：後陽台三合一門門框膠條。補充報修：密封膠條：變形。": "Item yang dilaporkan: balkon belakang · pintu tiga fungsi · kusen pintu · strip karet. Tambahan yang dilaporkan: strip perapat: berubah bentuk.",
+    "浴櫃櫃體受損": "Badan kabinet kamar mandi mengalami kerusakan.",
     "客浴櫃門鬆脫": "Pintu kabinet kamar mandi tamu longgar.",
     "報修項目：鞋櫃、風口上。": "Item yang dilaporkan: lemari sepatu; lubang ventilasi · atas.",
     "報修項目：次臥窗戶；報修提及刮傷。報修項目：水痕、玻璃外側。": "Item yang dilaporkan: kamar tidur kedua · jendela; laporan menyebutkan tergores. Item yang dilaporkan: bekas air; sisi luar kaca.",
@@ -1081,19 +1082,19 @@
     "": ""
   },
   "trade": {
-    "其他": "Lainnya",
-    "園藝": "Pertamanan",
-    "地坪": "Lantai",
     "廚具": "Peralatan dapur",
-    "弱電": "Arus lemah",
+    "其他": "Lainnya",
+    "門框扇": "Kusen dan daun pintu",
     "水電": "Listrik dan perpipaan",
-    "油漆": "Pengecatan",
-    "泥作粉刷": "Pekerjaan plester",
-    "清潔": "Pembersihan",
-    "石材": "Batu",
     "磁磚": "Ubin",
     "衛浴設備": "Perlengkapan kamar mandi",
     "鋁窗及玻璃": "Jendela aluminium dan kaca",
-    "門框扇": "Kusen dan daun pintu"
+    "石材": "Batu",
+    "弱電": "Arus lemah",
+    "油漆": "Pengecatan",
+    "清潔": "Pembersihan",
+    "地坪": "Lantai",
+    "園藝": "Pertamanan",
+    "泥作粉刷": "Pekerjaan plester"
   }
 }

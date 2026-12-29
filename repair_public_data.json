@@ -3,15 +3,15 @@
     "A": {
       "total": 78,
       "open": 0,
-      "working": 8,
-      "completed": 70,
+      "working": 4,
+      "completed": 74,
       "needs_review": 0
     },
     "B": {
       "total": 188,
       "open": 1,
-      "working": 9,
-      "completed": 178,
+      "working": 8,
+      "completed": 179,
       "needs_review": 0
     },
     "C": {
@@ -24,14 +24,14 @@
     "D": {
       "total": 260,
       "open": 0,
-      "working": 17,
-      "completed": 243,
+      "working": 15,
+      "completed": 245,
       "needs_review": 0
     },
     "E": {
-      "total": 180,
+      "total": 181,
       "open": 0,
-      "working": 8,
+      "working": 9,
       "completed": 172,
       "needs_review": 0
     },
@@ -45,8 +45,8 @@
     "G": {
       "total": 192,
       "open": 0,
-      "working": 13,
-      "completed": 179,
+      "working": 12,
+      "completed": 180,
       "needs_review": 0
     }
   },
@@ -540,7 +540,7 @@
           "floor": "8F",
           "description": "報修項目：門檻蓋板。",
           "trade": "門框扇",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -780,7 +780,7 @@
           "floor": "6F",
           "description": "主浴：水量小。",
           "trade": "水電",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -820,7 +820,7 @@
           "floor": "14F",
           "description": "報修項目：水槽。補充報修：水槽：異音。",
           "trade": "廚具",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -830,7 +830,7 @@
           "floor": "03F",
           "description": "報修項目：廚房水龍頭。",
           "trade": "水電",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         }
@@ -2715,7 +2715,7 @@
           "floor": "13F",
           "description": "報修項目：後陽台燈罩；報修提及摩擦。",
           "trade": "水電",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         }
@@ -6245,7 +6245,7 @@
           "floor": "12F",
           "description": "櫥櫃：凹洞。",
           "trade": "廚具",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -6415,7 +6415,7 @@
           "floor": "2F",
           "description": "門體有裂縫",
           "trade": "門框扇",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -8551,6 +8551,16 @@
           "description": "報修項目：後陽台三合一門門框膠條。補充報修：密封膠條：變形。",
           "trade": "門框扇",
           "status": "已完成",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "E-0181",
+          "unit": "E1",
+          "floor": "09F",
+          "description": "浴櫃櫃體受損",
+          "trade": "衛浴設備",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         }
@@ -11030,7 +11040,7 @@
           "floor": "9F",
           "description": "報修項目：窗外；報修提及髒污。",
           "trade": "其他",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -11827,5 +11837,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-25T09:04:27Z"
+  "verifiedAt": "2026-12-29T02:19:22Z"
 }
