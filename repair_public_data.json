@@ -1,22 +1,22 @@
 {
   "aggregates": {
     "A": {
-      "total": 78,
-      "open": 0,
-      "working": 4,
+      "total": 83,
+      "open": 4,
+      "working": 5,
       "completed": 74,
       "needs_review": 0
     },
     "B": {
-      "total": 188,
-      "open": 1,
+      "total": 189,
+      "open": 2,
       "working": 8,
       "completed": 179,
       "needs_review": 0
     },
     "C": {
-      "total": 142,
-      "open": 1,
+      "total": 144,
+      "open": 3,
       "working": 12,
       "completed": 129,
       "needs_review": 0
@@ -36,15 +36,15 @@
       "needs_review": 0
     },
     "F": {
-      "total": 134,
-      "open": 0,
+      "total": 135,
+      "open": 1,
       "working": 4,
       "completed": 130,
       "needs_review": 0
     },
     "G": {
-      "total": 192,
-      "open": 0,
+      "total": 196,
+      "open": 4,
       "working": 12,
       "completed": 180,
       "needs_review": 0
@@ -831,6 +831,56 @@
           "description": "報修項目：廚房水龍頭。",
           "trade": "水電",
           "status": "已完成",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0082",
+          "unit": "A1",
+          "floor": "10F",
+          "description": "兩間廁所壁磚多處需補填縫",
+          "trade": "磁磚",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0083",
+          "unit": "A1",
+          "floor": "10F",
+          "description": "後陽台有生鏽情形，需清潔",
+          "trade": "清潔",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0084",
+          "unit": "A1",
+          "floor": "10F",
+          "description": "浴室吊櫃門片下方破損，櫃門縫隙過大",
+          "trade": "衛浴設備",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0085",
+          "unit": "A1",
+          "floor": "10F",
+          "description": "廚房吊櫃上方門片破損",
+          "trade": "廚具",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "A-0086",
+          "unit": "A2",
+          "floor": "11F",
+          "description": "玄關門外側掉漆",
+          "trade": "門框扇",
+          "status": "處理中",
           "completeDate": "",
           "note": ""
         }
@@ -2718,6 +2768,16 @@
           "status": "已完成",
           "completeDate": "",
           "note": ""
+        },
+        {
+          "caseId": "B-0189",
+          "unit": "B5",
+          "floor": "15F",
+          "description": "主臥紗窗閉合後上下方有明顯縫隙",
+          "trade": "鋁窗及玻璃",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
         }
       ]
     },
@@ -4141,6 +4201,26 @@
           "description": "報修項目：牆面；報修提及未貼合。報修項目：牆壁。報修項目：牆面內。補充報修：積水、漏水。",
           "trade": "衛浴設備",
           "status": "已完成",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0143",
+          "unit": "C2",
+          "floor": "13F",
+          "description": "主浴衛浴設備有較深刮痕",
+          "trade": "衛浴設備",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0144",
+          "unit": "C2",
+          "floor": "13F",
+          "description": "陽台燈具電源開關異常，燈無法關閉",
+          "trade": "水電",
+          "status": "未處理",
           "completeDate": "",
           "note": ""
         }
@@ -9908,6 +9988,16 @@
           "status": "已完成",
           "completeDate": "",
           "note": ""
+        },
+        {
+          "caseId": "F-0141",
+          "unit": "F2",
+          "floor": "10F",
+          "description": "陽台落地窗紗窗尚未裝妥",
+          "trade": "鋁窗及玻璃",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
         }
       ]
     },
@@ -11833,9 +11923,49 @@
           "status": "處理中",
           "completeDate": "",
           "note": ""
+        },
+        {
+          "caseId": "G-0194",
+          "unit": "G1",
+          "floor": "5F",
+          "description": "玄關門刮傷",
+          "trade": "其他",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "G-0195",
+          "unit": "G1",
+          "floor": "9F",
+          "description": "主臥窗外有油漆髒污，需清潔",
+          "trade": "鋁窗及玻璃",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "G-0196",
+          "unit": "G2",
+          "floor": "13F",
+          "description": "次臥地板磁磚有小洞，需修補",
+          "trade": "磁磚",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "G-0197",
+          "unit": "G2",
+          "floor": "13F",
+          "description": "兩間次臥窗戶及窗框需清潔處理",
+          "trade": "清潔",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
         }
       ]
     }
   },
-  "verifiedAt": "2026-12-29T02:19:22Z"
+  "verifiedAt": "2026-12-29T03:12:55Z"
 }
