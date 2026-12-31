@@ -24,8 +24,8 @@
     "D": {
       "total": 260,
       "open": 0,
-      "working": 15,
-      "completed": 245,
+      "working": 14,
+      "completed": 246,
       "needs_review": 0
     },
     "E": {
@@ -5335,7 +5335,7 @@
           "floor": "9F",
           "description": "報修項目：地板。報修項目：地板縫；報修提及高低差。",
           "trade": "磁磚",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
