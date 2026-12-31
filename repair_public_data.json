@@ -3,8 +3,8 @@
     "A": {
       "total": 83,
       "open": 4,
-      "working": 5,
-      "completed": 74,
+      "working": 3,
+      "completed": 76,
       "needs_review": 0
     },
     "B": {
@@ -15,8 +15,8 @@
       "needs_review": 0
     },
     "C": {
-      "total": 144,
-      "open": 3,
+      "total": 152,
+      "open": 11,
       "working": 12,
       "completed": 129,
       "needs_review": 0
@@ -37,14 +37,14 @@
     },
     "F": {
       "total": 135,
-      "open": 1,
+      "open": 0,
       "working": 4,
-      "completed": 130,
+      "completed": 131,
       "needs_review": 0
     },
     "G": {
-      "total": 196,
-      "open": 4,
+      "total": 197,
+      "open": 5,
       "working": 12,
       "completed": 180,
       "needs_review": 0
@@ -750,7 +750,7 @@
           "floor": "13F",
           "description": "主臥構件下緣內側氧化",
           "trade": "鋁窗及玻璃",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -760,7 +760,7 @@
           "floor": "13F",
           "description": "報修項目：馬桶蓋螺絲；報修提及無法固定。",
           "trade": "衛浴設備",
-          "status": "處理中",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         },
@@ -4220,6 +4220,86 @@
           "floor": "13F",
           "description": "陽台燈具電源開關異常，燈無法關閉",
           "trade": "水電",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0145",
+          "unit": "C5",
+          "floor": "06F",
+          "description": "後陽台管線於冷氣管安裝時刮傷，需補漆。",
+          "trade": "油漆",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0146",
+          "unit": "C3",
+          "floor": "07F",
+          "description": "電梯護板需修補。",
+          "trade": "石材",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0147",
+          "unit": "C2",
+          "floor": "08F",
+          "description": "室內多處地磚需檢查。",
+          "trade": "磁磚",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0148",
+          "unit": "C3",
+          "floor": "07F",
+          "description": "梯廳地磚有髒污及膠痕，需清潔。",
+          "trade": "清潔",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0149",
+          "unit": "C3",
+          "floor": "07F",
+          "description": "電梯旁大門無法固定。",
+          "trade": "門框扇",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0150",
+          "unit": "C3",
+          "floor": "07F",
+          "description": "電梯旁大門門扇及門框有刮痕。",
+          "trade": "門框扇",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0151",
+          "unit": "C5",
+          "floor": "06F",
+          "description": "後陽台給水管周邊牆面及矽利康收邊破損；不鏽鋼管有凹陷與刮傷，需更換受損管件並修繕防水收邊。",
+          "trade": "水電",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
+        },
+        {
+          "caseId": "C-0152",
+          "unit": "C5",
+          "floor": "06F",
+          "description": "淋浴玻璃門無法正常關閉，需調整門扇及五金水平；防水膠條漏水需修繕。",
+          "trade": "衛浴設備",
           "status": "未處理",
           "completeDate": "",
           "note": ""
@@ -9995,7 +10075,7 @@
           "floor": "10F",
           "description": "陽台落地窗紗窗尚未裝妥",
           "trade": "鋁窗及玻璃",
-          "status": "未處理",
+          "status": "已完成",
           "completeDate": "",
           "note": ""
         }
@@ -11963,9 +12043,19 @@
           "status": "未處理",
           "completeDate": "",
           "note": ""
+        },
+        {
+          "caseId": "G-0198",
+          "unit": "G3",
+          "floor": "11F",
+          "description": "停車區積水，需處理。",
+          "trade": "水電",
+          "status": "未處理",
+          "completeDate": "",
+          "note": ""
         }
       ]
     }
   },
-  "verifiedAt": "2026-12-29T03:12:55Z"
+  "verifiedAt": "2026-12-31T04:32:24Z"
 }
